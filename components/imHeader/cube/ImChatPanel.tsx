@@ -1,4 +1,6 @@
-import { FaIconPro, UserHeadMy } from '@/components';
+import { Icon as MdiIcon } from '@iconify/react/offline';
+import mdi from '@features/fa-admin-pages/components/icons/mdi-common.json';
+import { UserHeadMy } from '@/components';
 import { Im } from '@/types';
 import { MessageOutlined } from '@ant-design/icons';
 import { FaFlexRestLayout } from '@fa/ui';
@@ -31,7 +33,7 @@ export default function ImChatPanel() {
           <MessageOutlined />
         </div>
         <div className={clsx('fa-im-wx-panel-left-btn', menu === 'user' && 'fa-im-wx-panel-left-btn-selected')} onClick={() => setMenu('user')}>
-          <FaIconPro icon="fa-solid fa-address-book" />
+          <MdiIcon icon={mdi["contacts"]} fontSize={18} />
         </div>
       </div>
 

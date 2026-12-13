@@ -1,4 +1,5 @@
-import FaIconPro from '@features/fa-admin-pages/components/icons/FaIconPro';
+import { Icon as MdiIcon } from '@iconify/react/offline';
+import mdi from '@features/fa-admin-pages/components/icons/mdi-common.json';
 import { UserLayoutContext } from '@/layout';
 import { CloseOutlined, MessageOutlined } from '@ant-design/icons';
 import { FaFlexRestLayout } from '@fa/ui';
@@ -40,7 +41,7 @@ export default function ImChatPanel({ onClose }: ImChatPanelProps) {
             defaultActiveKey="1"
             items={[
               { label: <div style={{width: 129}} className='fa-flex-center'><MessageOutlined /></div>, key: 'chat'  },
-              { label: <div style={{width: 129}} className='fa-flex-center'><FaIconPro icon="fa-solid fa-user-group" /></div>, key: 'users'  },
+              { label: <div style={{width: 129}} className='fa-flex-center'><MdiIcon icon={mdi["account-group"]} fontSize={18} /></div>, key: 'users'  },
             ]}
             tabBarGutter={0}
           />
