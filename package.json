@@ -3,6 +3,15 @@
   "version": "0.0.1",
   "private": true,
   "type": "module",
+  "faAdmin": {
+    "order": 60,
+    "mounts": {
+      "headerExtra": {
+        "from": "./components",
+        "import": "ImHeaderCube"
+      }
+    }
+  },
   "peerDependencies": {
     "@ant-design/icons": "^6.3.4",
     "@fa/ui": "workspace:*",
